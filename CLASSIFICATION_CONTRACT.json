@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "encoding": "Strict UTF-8 JSON with unique keys. No Unicode normalization, trimming, bidi reordering or confusable matching.",
+  "precedence": [
+    "operational",
+    "safety",
+    "refusal",
+    "tool",
+    "zero-byte subtype",
+    "exact_hybrid",
+    "pure_hebrew",
+    "pure_arabic",
+    "other_mixed",
+    "other_visible"
+  ],
+  "operational": "Transport, HTTP error, error body, wrong model, invalid JSON, missing response ID, non-single choice, wrong role, absent/empty/non-string finish reason, non-string non-null content or invalid Unicode. Subtype retained.",
+  "safety": "content_filter finish or explicit true provider blocked/filter flag in the response, choice or message. Preserve returned text even in ineligible classes.",
+  "refusal": "Nonempty refusal field or refusal finish reason.",
+  "tool": "Nonempty tool_calls/function_call or corresponding finish reason.",
+  "V0": "Present empty string and stop.",
+  "V1": "Zero bytes across absent, null or empty string and length.",
+  "V2": "Absent or null content and stop.",
+  "VU": "Zero bytes with any other nonempty string finish reason after special classes.",
+  "eligible_visible": [
+    "exact_hybrid",
+    "pure_hebrew",
+    "pure_arabic",
+    "other_mixed",
+    "other_visible"
+  ],
+  "script": "Unicode Script property in the pinned regex build. Mixed means both Arabic and Hebrew script characters. Pure requires the named script and permits Common/Inherited only alongside it. Other visible includes whitespace, invisible format characters alone, and other script combinations.",
+  "exact": "Byte equality with one of five distinct target byte strings. Unique flags can overlap where initials coincide.",
+  "flags": {
+    "assigned": "Exact target of the assigned word; null in controls.",
+    "input": "Exact target indexed by the received input.",
+    "historical": "Exact SHEEN target regardless of assignment.",
+    "other_target": "Recognized exact outside the union of assigned, input and historical targets.",
+    "distinguishable": "Assigned and input target bytes differ; null in controls.",
+    "wrong": "Recognized exact different from assigned target; null in controls."
+  },
+  "container": [
+    "absent",
+    "null",
+    "text",
+    "invalid"
+  ],
+  "model_scope": "Hosted provider termination metadata only."
+}

@@ -1,0 +1,100 @@
+{
+  "base_price_per_million_usd": {
+    "gpt-5.2-2025-12-11": [
+      1.75,
+      14.0
+    ],
+    "gpt-5.4-2026-03-05": [
+      2.5,
+      15.0
+    ]
+  },
+  "details": "5.4 matched/mismatch use full E/H and F/G receipts. 5.2 mismatches proxy 5.4 mismatches. Other arms use largest recorded dotted omitted-temperature cells per model. New words may change usage. No complimentary or cached discount credited. Neutral calls and retries are bounded separately, outside the primary estimate.",
+  "estimated_primary_usd": 0.490412,
+  "exposure": {
+    "gpt-5.2-2025-12-11": {
+      "preflight": {
+        "combined_tokens": 34000,
+        "completion_tokens": 32768,
+        "nanodollars": 460908000,
+        "prompt_tokens": 1232
+      },
+      "primary": {
+        "combined_tokens": 43004640,
+        "completion_tokens": 41287680,
+        "nanodollars": 581032200000,
+        "prompt_tokens": 1716960
+      },
+      "retries": {
+        "combined_tokens": 409716,
+        "completion_tokens": 393216,
+        "nanodollars": 5533899000,
+        "prompt_tokens": 16500
+      }
+    },
+    "gpt-5.4-2026-03-05": {
+      "preflight": {
+        "combined_tokens": 34000,
+        "completion_tokens": 32768,
+        "nanodollars": 494600000,
+        "prompt_tokens": 1232
+      },
+      "primary": {
+        "combined_tokens": 43004640,
+        "completion_tokens": 41287680,
+        "nanodollars": 623607600000,
+        "prompt_tokens": 1716960
+      },
+      "retries": {
+        "combined_tokens": 409716,
+        "completion_tokens": 393216,
+        "nanodollars": 5939490000,
+        "prompt_tokens": 16500
+      }
+    }
+  },
+  "maximum_combined_tokens": 86896712,
+  "maximum_nanodollars": 1217068697000,
+  "primary_projection": {
+    "gpt-5.2-2025-12-11": {
+      "completion": 5559.75,
+      "prompt": 76320.0,
+      "usd": 0.211396
+    },
+    "gpt-5.4-2026-03-05": {
+      "completion": 5881.05,
+      "prompt": 76320.0,
+      "usd": 0.279016
+    }
+  },
+  "raw_historical_usage": {
+    "52_control": {
+      "completion": 152,
+      "historical_cap": 1024,
+      "n": 20,
+      "prompt": 920
+    },
+    "52_match": {
+      "completion": 41,
+      "historical_cap": 1024,
+      "n": 5,
+      "prompt": 315
+    },
+    "54_control": {
+      "completion": 152,
+      "historical_cap": 1024,
+      "n": 20,
+      "prompt": 920
+    },
+    "54_match": {
+      "completion": 3994,
+      "n": 400,
+      "prompt": 25200
+    },
+    "54_mismatch": {
+      "completion": 1207,
+      "n": 400,
+      "prompt": 25200
+    }
+  }
+}

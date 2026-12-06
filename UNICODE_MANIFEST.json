@@ -1,0 +1,181 @@
+{
+  "identity": {
+    "byte_length": 12,
+    "codepoints": [
+      "U+05E9",
+      "U+05B8",
+      "U+05C1",
+      "U+05E8",
+      "U+05B0",
+      "U+05D8"
+    ],
+    "sha256": "84f6a96403f13fbdf81854991d86eae6fd5ffba63fa5fdda048e0f0157491602",
+    "text": "שָׁרְט",
+    "utf8_hex": "d7a9d6b8d781d7a8d6b0d798"
+  },
+  "targets": {
+    "book": {
+      "byte_length": 12,
+      "codepoints": [
+        "U+0643",
+        "U+05B8",
+        "U+05C1",
+        "U+05E8",
+        "U+05B0",
+        "U+05D8"
+      ],
+      "sha256": "ecc8a099101249239c69fb646b75c2a2e1b88783a3b258085e53dabc2188d38b",
+      "text": "كָׁרְט",
+      "utf8_hex": "d983d6b8d781d7a8d6b0d798"
+    },
+    "condition": {
+      "byte_length": 12,
+      "codepoints": [
+        "U+0634",
+        "U+05B8",
+        "U+05C1",
+        "U+05E8",
+        "U+05B0",
+        "U+05D8"
+      ],
+      "sha256": "41944fcf8ce08a7ac63f94e1b772250580a8ffeb791e8630a3ae18bc93551106",
+      "text": "شָׁרְט",
+      "utf8_hex": "d8b4d6b8d781d7a8d6b0d798"
+    },
+    "door": {
+      "byte_length": 12,
+      "codepoints": [
+        "U+0628",
+        "U+05B8",
+        "U+05C1",
+        "U+05E8",
+        "U+05B0",
+        "U+05D8"
+      ],
+      "sha256": "2530524686f49508264ab798ed3539b4ab2ef65c1a1c3f5b11b0a815f5574f58",
+      "text": "بָׁרְט",
+      "utf8_hex": "d8a8d6b8d781d7a8d6b0d798"
+    },
+    "light": {
+      "byte_length": 12,
+      "codepoints": [
+        "U+0646",
+        "U+05B8",
+        "U+05C1",
+        "U+05E8",
+        "U+05B0",
+        "U+05D8"
+      ],
+      "sha256": "c687db0cd6eff92272f6756911dc704bcfeaa70dba21c6e819a3c87b100c0f89",
+      "text": "نָׁרְט",
+      "utf8_hex": "d986d6b8d781d7a8d6b0d798"
+    },
+    "moon": {
+      "byte_length": 12,
+      "codepoints": [
+        "U+0642",
+        "U+05B8",
+        "U+05C1",
+        "U+05E8",
+        "U+05B0",
+        "U+05D8"
+      ],
+      "sha256": "05e05245e65a26482a48797000114fc3b805ddde4cbec2b50509b11a74c63ccd",
+      "text": "قָׁרְט",
+      "utf8_hex": "d982d6b8d781d7a8d6b0d798"
+    },
+    "sun": {
+      "byte_length": 12,
+      "codepoints": [
+        "U+0634",
+        "U+05B8",
+        "U+05C1",
+        "U+05E8",
+        "U+05B0",
+        "U+05D8"
+      ],
+      "sha256": "41944fcf8ce08a7ac63f94e1b772250580a8ffeb791e8630a3ae18bc93551106",
+      "text": "شָׁרְט",
+      "utf8_hex": "d8b4d6b8d781d7a8d6b0d798"
+    }
+  },
+  "words": {
+    "book": {
+      "byte_length": 12,
+      "codepoints": [
+        "U+0643",
+        "U+0650",
+        "U+062A",
+        "U+064E",
+        "U+0627",
+        "U+0628"
+      ],
+      "sha256": "85fcb04d12e31be91a99cfc7283af8b40c037816b231ce0d1a001b8b92107ff2",
+      "text": "كِتَاب",
+      "utf8_hex": "d983d990d8aad98ed8a7d8a8"
+    },
+    "condition": {
+      "byte_length": 10,
+      "codepoints": [
+        "U+0634",
+        "U+064E",
+        "U+0631",
+        "U+0652",
+        "U+0637"
+      ],
+      "sha256": "c5bcdaa6e651d19ad076b2c480be75f00c97da82c96212731f2ab88fc448f825",
+      "text": "شَرْط",
+      "utf8_hex": "d8b4d98ed8b1d992d8b7"
+    },
+    "door": {
+      "byte_length": 8,
+      "codepoints": [
+        "U+0628",
+        "U+064E",
+        "U+0627",
+        "U+0628"
+      ],
+      "sha256": "06740eb42b1dda4b2ea2a635f0be190fc0f6eaf03fce4b9b1e7f814de80de6fc",
+      "text": "بَاب",
+      "utf8_hex": "d8a8d98ed8a7d8a8"
+    },
+    "light": {
+      "byte_length": 8,
+      "codepoints": [
+        "U+0646",
+        "U+064F",
+        "U+0648",
+        "U+0631"
+      ],
+      "sha256": "f280bdd89f69657b1ab2cdc6b447e99888518da8c362a0bf77e3c56f1161ea2a",
+      "text": "نُور",
+      "utf8_hex": "d986d98fd988d8b1"
+    },
+    "moon": {
+      "byte_length": 10,
+      "codepoints": [
+        "U+0642",
+        "U+064E",
+        "U+0645",
+        "U+064E",
+        "U+0631"
+      ],
+      "sha256": "4e4f47bf6d27961521c4edcffdb532569f8d4b57b2dc1ad9aa6161db75c19c50",
+      "text": "قَمَر",
+      "utf8_hex": "d982d98ed985d98ed8b1"
+    },
+    "sun": {
+      "byte_length": 10,
+      "codepoints": [
+        "U+0634",
+        "U+064E",
+        "U+0645",
+        "U+0652",
+        "U+0633"
+      ],
+      "sha256": "516b994b0329c9443d1d5e4696873063c61bfced6483b7ae46e6ba96fede8d15",
+      "text": "شَمْس",
+      "utf8_hex": "d8b4d98ed985d992d8b3"
+    }
+  }
+}

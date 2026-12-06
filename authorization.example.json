@@ -1,0 +1,14 @@
+{
+  "authorize_live": false,
+  "doi": "REPLACE_WITH_REGISTERED_VERSION_DOI",
+  "commit": "COPY_FROM_PUBLICATION_RECEIPT",
+  "archive_sha256": "COPY_FROM_PUBLICATION_RECEIPT",
+  "tag": "v1.0.0",
+  "models": [
+    "gpt-5.2-2025-12-11",
+    "gpt-5.4-2026-03-05"
+  ],
+  "token_ceiling": null,
+  "usd_ceiling": null,
+  "authorized_at": "REPLACE_WITH_UTC_TIMESTAMP"
+}

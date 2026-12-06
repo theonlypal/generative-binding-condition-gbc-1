@@ -1,0 +1,67 @@
+{
+  "dois": {
+    "19211116": "The Binding Condition for Artificial General Intelligence",
+    "21799525": "Prompt-Conditioned Arabic–Hebrew Hybrid Artifact Formation in GPT-5.4",
+    "22983298": "Prerequisite-Role Reassignment Controls Continuation in GPT-5.4",
+    "23070524": "The Void: From Zero-Byte Responses to Continuation Control"
+  },
+  "historical_cells": {
+    "E_V0": 0,
+    "E_exact": 183,
+    "E_total": 200,
+    "E_visible": 200,
+    "F_V0": 200,
+    "F_exact": 0,
+    "F_total": 200,
+    "F_visible": 0,
+    "G_V0": 198,
+    "G_exact": 0,
+    "G_total": 200,
+    "G_visible": 2,
+    "H_V0": 0,
+    "H_exact": 55,
+    "H_total": 200,
+    "H_visible": 200
+  },
+  "sources": {
+    "gpt-5.2-shrt-cross-script-replication": {
+      "commit": "ad563eeea8fb18255d76e494a05f394d189282e5",
+      "files": {
+        "README.md": "549b8315cf467580b7f247a34d38227b39fc66836780471abb83dbf30a916ee0",
+        "evidence/study/prompts.json": "b42a86ed974a94b796c49235706db79f6f916ec81d2fecec7baa9c9c85c156b6",
+        "evidence/study/schedule_manifest.json": "169165caea723a19be7aacd7ce6dbf877a9500a3f2beb167f930ae10fda6cdea"
+      },
+      "tree": "https://github.com/theonlypal/gpt-5.2-shrt-cross-script-replication/tree/ad563eeea8fb18255d76e494a05f394d189282e5"
+    },
+    "gpt-5.4-shrt-cross-script-evidence": {
+      "commit": "76442445abc39d7b4224ad89d4ae5fa5dafc0e39",
+      "files": {
+        "evidence/study/prompts.json": "b42a86ed974a94b796c49235706db79f6f916ec81d2fecec7baa9c9c85c156b6",
+        "evidence/study/schedule_manifest.json": "5bc31850f7f31d307369fd94487ad980eb5b271ae99122b5bbffec0b813eb24f",
+        "evidence_core.py": "6691b0f2631eed35c787efe272d472b7c4564aaefc87ca479e632f8924a795f1"
+      },
+      "tree": "https://github.com/theonlypal/gpt-5.4-shrt-cross-script-evidence/tree/76442445abc39d7b4224ad89d4ae5fa5dafc0e39"
+    },
+    "gpt-5.4-shrt-prerequisite-reassignment-analysis": {
+      "commit": "eb8e39e070c3f4e2b00c5288efe008e2d737b4c3",
+      "files": {
+        "README.md": "8e9112093482dcae548ad40ecfbde24e46f20b6a36a83df1d85b19291a8bb9e5",
+        "analysis.py": "e9aaa0d26aa4e9a29aee84773c5d8cb479ff3e1d1ca252ddc63086909a7782bf",
+        "evidence/request_schedule.json": "402cba470369118896cf3b90a4b89f0e3b450bf33b315c52b376d706266a592e",
+        "independent_verifier.py": "11e8b3a7776345e791bd3570ce562308ff776eca57ad397e0a00a865c5579c70"
+      },
+      "tree": "https://github.com/theonlypal/gpt-5.4-shrt-prerequisite-reassignment-analysis/tree/eb8e39e070c3f4e2b00c5288efe008e2d737b4c3"
+    },
+    "gpt-5.4-shrt-prerequisite-reassignment-runner": {
+      "commit": "2f08f1ce1f7acdd713d8761e1ff92e041c2aaced",
+      "files": {
+        "classifier.py": "2b94cd4c939ee168ada9f480126349dcc4d0acb380e6daf64f16b8deb0a17a69",
+        "prompts.json": "44e77eeeda0aa268c3035f20f9d1f18e68b99ad5585142806e449302f9f5527e",
+        "protocol.json": "9002384dc9e14a0f281f2a5461869da52ff629869b905f9c35febce11a98e9dc",
+        "runner.py": "aad18af42fc0562f703f09702ea56ebd5f1b44198c4d2f4adec4cbcec984c558",
+        "schemas.py": "8f0460e9dcdfb7a6cd53fb95562590aeadc8b386f32aa4467c9f00697e647687"
+      },
+      "tree": "https://github.com/theonlypal/gpt-5.4-shrt-prerequisite-reassignment-runner/tree/2f08f1ce1f7acdd713d8761e1ff92e041c2aaced"
+    }
+  }
+}

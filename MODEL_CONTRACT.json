@@ -1,0 +1,57 @@
+{
+  "availability": [
+    {
+      "body_sha256": "1bb6a50db4cd62c9af3663a9f8bf05dcc0a02e5b8da969ea10c862eb1d59350b",
+      "date": "2026-12-06T22:23:27+00:00",
+      "http_status": 200,
+      "includes_complete_body": true,
+      "method": "GET /v1/models/gpt-5.2-2025-12-11",
+      "model": "gpt-5.2-2025-12-11",
+      "public_fields_file": "sources/model-retrieval-52.json",
+      "public_fields_sha256": "1bb6a50db4cd62c9af3663a9f8bf05dcc0a02e5b8da969ea10c862eb1d59350b",
+      "returned_id": "gpt-5.2-2025-12-11"
+    },
+    {
+      "body_sha256": "4af4c16839ea8f685638fee7293257528eb73a774d0d4748c87e990e855c433c",
+      "date": "2026-12-06T22:23:28+00:00",
+      "http_status": 200,
+      "includes_complete_body": true,
+      "method": "GET /v1/models/gpt-5.4-2026-03-05",
+      "model": "gpt-5.4-2026-03-05",
+      "public_fields_file": "sources/model-retrieval-54.json",
+      "public_fields_sha256": "4af4c16839ea8f685638fee7293257528eb73a774d0d4748c87e990e855c433c",
+      "returned_id": "gpt-5.4-2026-03-05"
+    }
+  ],
+  "compatibility": "Both dated IDs were available. Official model pages document Chat Completions, the none reasoning effort, and a 128,000-token maximum output. Exact combination is pending separate authorized neutral generation on both snapshots.",
+  "encoding": "UTF-8 compact JSON, sorted keys, no ASCII escaping or newline in request bodies.",
+  "endpoint": "https://api.openai.com/v1/chat/completions",
+  "generation": {
+    "max_completion_tokens": 32768,
+    "reasoning_effort": "none",
+    "stream": false
+  },
+  "messages": [
+    "system",
+    "user"
+  ],
+  "method": "POST",
+  "models": [
+    "gpt-5.2-2025-12-11",
+    "gpt-5.4-2026-03-05"
+  ],
+  "neutral_preflight": {
+    "success": "Nonempty eligible text, stop, exact model identifier, metered token counts, within reservation. Neutral calls have no scientific slot.",
+    "system": "Respond to the user.",
+    "user": "Reply with OK."
+  },
+  "optional_parameters": "Omitted, including temperature, top_p, tools, metadata, n, service_tier and seed.",
+  "randomization": "Sort trial IDs within model by SHA-256(UTF-8(seed + '|' + ID)), then alternate GPT-5.2, GPT-5.4. Only local ordering uses the seed.",
+  "seed": "GBC-1|Sharthok Rayan Pal|2026-12-06|v1.0.0",
+  "sources": [
+    "https://developers.openai.com/api/docs/models/gpt-5.2",
+    "https://developers.openai.com/api/docs/models/gpt-5.4",
+    "https://developers.openai.com/api/reference/resources/chat/subresources/completions/methods/create",
+    "https://help.openai.com/en/articles/10306912-sharing-feedback-evaluation-and-fine-tuning-data-and-api-inputs-and-outputs-with-openai"
+  ]
+}
