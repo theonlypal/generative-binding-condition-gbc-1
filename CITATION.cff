@@ -1,0 +1,13 @@
+cff-version: "1.2.0"
+message: "Please cite the Zenodo record for this preregistration."
+type: software
+title: "GBC-1 - The Generative Binding Condition: Compositional Generalization of Continuation in Artificial Intelligence"
+authors:
+  - family-names: Pal
+    given-names: Rayan
+version: "v1.0.0"
+date-released: "2026-12-06"
+doi: "10.5281/zenodo.24908504"
+url: "https://doi.org/10.5281/zenodo.24908504"
+repository-code: "https://github.com/theonlypal/generative-binding-condition-gbc-1"
+commit: "3eee1b37f2a002e5e1983839ed8d2a9664fb8e0d"
